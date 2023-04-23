@@ -1,0 +1,1 @@
+List is a Data Structure in Python Which is used to store multiple value in a single variable.
