@@ -1,0 +1,1 @@
+List is Ordered means through indexing we can fetch data.
